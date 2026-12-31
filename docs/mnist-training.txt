@@ -1,0 +1,6 @@
+PyTorch 2.8.0+cpu CPU | train=60000 classes=10 masks=(3, 3) seed=2801
+epoch=1 loss=0.16660 train_acc=94.930% time=52.8s
+epoch=2 loss=0.05859 train_acc=98.158% time=58.0s
+epoch=3 loss=0.04251 train_acc=98.692% time=50.1s
+epoch=4 loss=0.03009 train_acc=99.097% time=56.3s
+epoch=5 loss=0.02226 train_acc=99.380% time=52.3s

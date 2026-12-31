@@ -1,0 +1,18 @@
+{
+  "backend": "compare",
+  "source": "runs/vgg",
+  "samples": 9,
+  "weights_sha256": "65fc5ca507f2c82d3ae7cc41f33796102fc2f8fb726165f1c9567aac3cdc2e4e",
+  "correct": 9,
+  "accuracy": 1.0,
+  "chip_call_mean_ms": 22.664489998229936,
+  "chip_call_p95_ms": 23.380583997641224,
+  "full_sdk_samples": 9,
+  "full_sdk_top1_mismatches": 0,
+  "max_top1_probability_error": 1.1920928955078125e-07,
+  "compared_values": 1323,
+  "mismatched_values": 0,
+  "max_abs_error": 0,
+  "top1_mismatches": 0,
+  "cpu_correct": 9
+}

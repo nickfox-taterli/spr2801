@@ -1,0 +1,18 @@
+{
+  "backend": "compare",
+  "source": "runs/rgb",
+  "samples": 9,
+  "weights_sha256": "c5c26c07bf5ae587102c771ea89891ec71a8d7cb9c3c71fa0bf934893ae6b0e3",
+  "correct": 9,
+  "accuracy": 1.0,
+  "chip_call_mean_ms": 22.30727499975021,
+  "chip_call_p95_ms": 22.466735997295473,
+  "full_sdk_samples": 9,
+  "full_sdk_top1_mismatches": 0,
+  "max_top1_probability_error": 5.960464477539063e-08,
+  "compared_values": 14112,
+  "mismatched_values": 0,
+  "max_abs_error": 0,
+  "top1_mismatches": 0,
+  "cpu_correct": 9
+}

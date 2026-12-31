@@ -1,0 +1,15 @@
+{
+  "backend": "native-compare",
+  "source": "mnist",
+  "samples": 10000,
+  "weights_sha256": "061188c56ed15464196a22bfe7a87a3a2156edd75d5b14dc351fff6106b08261",
+  "correct": 9886,
+  "accuracy": 0.9886,
+  "chip_call_mean_ms": 23.287034588547975,
+  "chip_call_p95_ms": 26.087300647122895,
+  "compared_values": 15680000,
+  "mismatched_values": 0,
+  "max_abs_error": 0,
+  "top1_mismatches": 0,
+  "cpu_correct": 9886
+}
